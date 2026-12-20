@@ -1,0 +1,34 @@
+# How to setup Claude Project : 
+
+- Click on the Project (+) to create a new Project.
+- Provide the Name of the Project.
+- Description of the Project on a high Level what do you want to do.
+- Instructions on giving what needs to be done, is there any specific rule that needs to be applied.
+
+# For Example : 
+
+Name : Excel Pivot and CleanUp.
+
+# Description : 
+
+Using this Project I want to work with Claude on the Excel Clean up and pivot Chart Creation based on Excel Data to get an understanding of the business.
+
+# Instructions : 
+
+- Automated Excel Cleaning.
+- Identify and remove duplicate records.
+- Handle missing values.
+- Standardize inconsistent text and date formats.
+- Identify invalid or suspicious records.
+- AI-Powered Data Analysis.
+- Understand user instructions in natural language.
+- Recommend useful dimensions and metrics.
+- Generate summaries from the uploaded dataset.
+- Pivot Table Creation.
+- Create pivot tables based on user requirements.
+- Group data by categories such as region, product or month.
+- Calculate sum, count and average metrics.
+- Interactive Chart Generation.
+- Generate bar charts, pie charts and line charts.
+- Visualize business performance.
+- Download the cleaned Excel file and generated reports.
