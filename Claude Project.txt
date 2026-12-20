@@ -1,19 +1,19 @@
-# How to setup Claude Project : 
+#How to setup Claude Project : 
 
 - Click on the Project (+) to create a new Project.
 - Provide the Name of the Project.
 - Description of the Project on a high Level what do you want to do.
 - Instructions on giving what needs to be done, is there any specific rule that needs to be applied.
 
-# For Example : 
+#For Example : 
 
 Name : Excel Pivot and CleanUp.
 
-# Description : 
+#Description : 
 
 Using this Project I want to work with Claude on the Excel Clean up and pivot Chart Creation based on Excel Data to get an understanding of the business.
 
-# Instructions : 
+#Instructions : 
 
 - Automated Excel Cleaning.
 - Identify and remove duplicate records.
